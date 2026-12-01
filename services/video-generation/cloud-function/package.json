@@ -1,0 +1,33 @@
+{
+  "name": "veo-video-api-cloud-functions",
+  "version": "1.0.0",
+  "description": "Gemini Veo AI Video Generation API - Cloud Functions",
+  "main": "index.js",
+  "scripts": {
+    "start": "functions-framework --target=app",
+    "deploy": "gcloud functions deploy veo-video-api --runtime nodejs20 --trigger http --allow-unauthenticated --memory 512MB --timeout 540s",
+    "deploy-auth": "gcloud functions deploy veo-video-api --runtime nodejs20 --trigger http --memory 512MB --timeout 540s",
+    "test": "npm start"
+  },
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.3.0",
+    "express": "^4.19.2",
+    "axios": "^1.10.0",
+    "cors": "^2.8.5",
+    "helmet": "^8.1.0",
+    "express-rate-limit": "^7.5.1",
+    "google-auth-library": "^10.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "google-cloud-functions",
+    "vertex-ai",
+    "video-generation",
+    "ai",
+    "serverless"
+  ],
+  "author": "Movable Games",
+  "license": "MIT"
+}
